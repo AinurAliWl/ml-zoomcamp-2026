@@ -1,0 +1,29 @@
+{
+  "python": "3.11.18",
+  "torch": "2.9.0+cpu",
+  "torchvision": "0.24.0+cpu",
+  "numpy": "2.3.3",
+  "pillow": "11.3.0",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "device": "cpu",
+  "torch_num_threads": 2,
+  "seed": 42,
+  "baseline_loader_seed": 42,
+  "augmented_loader_seed": 43,
+  "dataset_sha256": "9e53453e3017502f22860cb08558f0cdb343e102fb61feab75960616185e7d67",
+  "reference_train_sha256": "118b3369c9dc2281913bd1599894d35a66fc61d9f5fae22cb6a3cf5cc1ac9e3f",
+  "training_images": 800,
+  "evaluation_images": 201,
+  "class_to_idx": {
+    "curly": 0,
+    "straight": 1
+  },
+  "epochs_per_phase": 10,
+  "duration_seconds": 430.274,
+  "notebook_verification": {
+    "executed": true,
+    "execution_method": "IPython in-process; this runtime restricts kernel network sockets",
+    "training_mode": "read_completed_reference_histories",
+    "code_cells": 7
+  }
+}

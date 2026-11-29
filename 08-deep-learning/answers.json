@@ -1,0 +1,8 @@
+{
+  "q1_loss": "nn.BCEWithLogitsLoss()",
+  "q2_parameters": 20073473,
+  "q3_baseline_median_train_accuracy": 0.808125,
+  "q4_baseline_train_loss_population_std": 0.13934069829701942,
+  "q5_augmented_mean_evaluation_loss": 0.575828219008683,
+  "q6_augmented_last_five_evaluation_accuracy": 0.7203980099502487
+}
