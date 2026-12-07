@@ -1,0 +1,10 @@
+{
+  "Q1": "output",
+  "Q2": "200x200",
+  "Q3": "-1.056",
+  "Q4": "0.728",
+  "Q5": "public.ecr.aws/lambda/python:3.13",
+  "Q6_expected": "0.728",
+  "Q6_container": "0.728",
+  "Q6_status": "verified_by_container_invocation"
+}

@@ -1,0 +1,13 @@
+{
+  "repository": "https://github.com/DataTalksClub/machine-learning-zoomcamp",
+  "commit": "7225657574f1c53da9bbc8de7d3ab2197d404c1d",
+  "directory": "cohorts/2026/homework/09-serverless",
+  "unchanged_reference_files": {
+    "Dockerfile": "184a93301af5ee27912681574ed467e03465e1e6611dcf52d94365f47f67c48e",
+    "asset_manifest.json": "c8346b4070341d93a5c1e4b266a63a2f8548ff2cc238e7ad34a31bcfe04b6b9e",
+    "lambda_function.py": "27dfa48360db88cbc15dee6fdb9ec1890c90eefa0efcba693c910a3f9b460a3b",
+    "requirements-lambda.txt": "4f94360d655d695982e45dccd788f07024010410926fa964e6942e086d3c79a2",
+    "requirements.txt": "4f94360d655d695982e45dccd788f07024010410926fa964e6942e086d3c79a2",
+    "smoke_test.py": "ca95d1616b237ad162fdd718e6aa54b22f7dae2a4f1ca2b720a1f7aa88878608"
+  }
+}

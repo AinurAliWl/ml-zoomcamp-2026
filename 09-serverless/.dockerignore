@@ -1,0 +1,10 @@
+.venv*/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+*.ipynb
+*.md
+verification_local.json
+container_verification.json
+answers.json
+course_tree.json
